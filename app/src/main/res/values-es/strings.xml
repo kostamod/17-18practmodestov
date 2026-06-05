@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">pr17_Anastasi</string>
+    <string name="title">Título</string>
+    <string name="details">Detalles</string>
+    <string name="crime_solved">Solucionado</string>
+    <string name="enter_a_title">Introduzca un título para el crimen.</string>
+    <string name="click">Hacer clic</string>
+    <string name="next">Siguiente</string>
+    <string name="ok">OK</string>
+    <string name="checkbox_click">Has pulsado la casilla</string>
+    <string name="enabled">Activado</string>
+    <string name="disabled">Desactivado</string>
+    <string name="empty_title">El título no puede estar vacío</string>
+    <string name="fill_title_first">Primero introduzca el título</string>
+    <string name="data">Fecha %1$s</string>
+    <string name="crime_solved_snackbar">¡El crimen se marcó como resuelto!</string>
+
+    <string name="new_crime">Crimen nuevo</string>
+    <string name="crime_suspect_text">Elegir sospechoso</string>
+    <string name="crime_report_text">Enviar informe del crimen</string>
+    <string name="crime_report">%1$s! El crimen fue descubierto el %2$s. %3$s, y %4$s</string>
+    <string name="crime_report_solved">El caso está resuelto</string>
+    <string name="crime_report_unsolved">El caso no está resuelto</string>
+    <string name="crime_report_no_suspect">no hay sospechoso.</string>
+    <string name="crime_report_suspect">el/la sospechoso/a es %s.</string>
+    <string name="crime_report_subject">Informe del crimen CriminalIntent</string>
+    <string name="send_report">Enviar el informe del crimen a través de</string>
+    <string name="button_click_message">gg</string>
+</resources>

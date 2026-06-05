@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">pr17_Anastasi</string>
+    <string name="title">Title</string>
+    <string name="details">Details</string>
+    <string name="crime_solved">Solved</string>
+    <string name="enter_a_title">Enter a title for the crime.</string>
+    <string name="click">Click</string>
+    <string name="next">Next</string>
+    <string name="ok">OK</string>
+    <string name="checkbox_click">You clicked the checkbox</string>
+    <string name="enabled">Enabled</string>
+    <string name="disabled">Disabled</string>
+    <string name="empty_title">Title cannot be empty</string>
+    <string name="fill_title_first">Please enter the title first</string>
+    <string name="data">Date %1$s</string>
+    <string name="crime_solved_snackbar">Crime marked as solved!</string>
+
+    <string name="new_crime">New Crime</string>
+    <string name="crime_suspect_text">Choose Suspect</string>
+    <string name="crime_report_text">Send Crime Report</string>
+    <string name="crime_report">%1$s! The crime was discovered on %2$s. %3$s, and %4$s</string>
+    <string name="crime_report_solved">The case is solved</string>
+    <string name="crime_report_unsolved">The case is not solved</string>
+    <string name="crime_report_no_suspect">there is no suspect.</string>
+    <string name="crime_report_suspect">the suspect is %s.</string>
+    <string name="crime_report_subject">CriminalIntent Crime Report</string>
+    <string name="send_report">Send crime report via</string>
+    <string name="button_click_message">gg</string>
+</resources>
